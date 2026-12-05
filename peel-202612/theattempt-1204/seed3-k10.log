@@ -1,0 +1,5 @@
+parents=2567284 k=10 raw=563701582 orbits=484731591 accepted=46749427 raw/acc=12.058 orb/acc=10.369 h1cmp=1468654623 h2cmp=26726332 iso=10786501 aut_nontriv=1251906 aut_capped=62 iso_s=9.39 tight=0 emitted=0 sec=85.880 par/s=29894 us/orbit=0.18
+parents=16999 k=8 raw=1857709 orbits=1488515 accepted=183231 raw/acc=10.139 orb/acc=8.124 h1cmp=4257197 h2cmp=169771 iso=68675 aut_nontriv=10142 aut_capped=3 iso_s=0.04 tight=18 emitted=0 sec=0.578 par/s=29410 us/orbit=0.39
+parents=183231 k=9 raw=28551565 orbits=23746711 accepted=2567284 raw/acc=11.121 orb/acc=9.250 h1cmp=69952557 h2cmp=1853067 iso=755627 aut_nontriv=99577 aut_capped=13 iso_s=0.64 tight=27 emitted=0 sec=12.804 par/s=14310 us/orbit=0.54
+parents=2567284 k=10 raw=563701582 orbits=484731591 accepted=46749427 raw/acc=12.058 orb/acc=10.369 h1cmp=1465600956 h2cmp=26630233 iso=10889364 aut_nontriv=1251906 aut_capped=62 iso_s=10.82 tight=40 emitted=0 sec=320.508 par/s=8010 us/orbit=0.66
+DONE

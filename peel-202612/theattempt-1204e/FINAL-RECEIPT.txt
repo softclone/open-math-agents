@@ -1,0 +1,66 @@
+deskL — K-2PT (the |Max|=2 slice of GAP-PEEL)          theattempt-1204e / 2026-12-04
+================================================================================
+
+RESULT
+  K-2PT is NOT closed.  It is now reduced to TWO named statements, one of
+  the two branches is proved closed, and a sub-case of the other is proved:
+
+    K-2PT  <=  K-2PT-A  AND  K-2PT-U2        (Theorem L-RED)
+
+    K-2PT-A   interior-free Q, |Max(Q)|=2, a = prec-least maximal
+              =>  I_a subset I_b  (i.e. A := I_a\I_b = empty)        [OPEN]
+    K-2PT-U2  A = empty and |U| >= 2, U := R\I_a  =>  Q has an
+              interior pair                                        [OPEN]
+
+  PROVED HERE
+    * U = empty is impossible                                  (Cor. 3)
+    * |U| = 1  =>  U = {top of R}, Q = I_a (+) B3, K-2PT holds  (Thm L-U1)
+    * |U| >= 2 and I_a below all of U => interior pair         (L-U2-SERIES)
+    * exact two-slot theorem for p(a,b)                        (Thm L-SLOT)
+    * exact one-slot theorem for p(z,y) + room form            (Thm L-ONE)
+    * per-LE 2+2 inequality + p(al,be) <= p(a,b)                (Thm L-2+2)
+    * I_a u I_b = R ; A x B all incomparable ; B != empty       (Thm L-STRUCT)
+
+  CORRECTED FROM deskK
+    * K-SLOT: deskK's proof was an assertion; here it is an exact corollary of
+      L-SLOT with the equality case (p(a,b)=1/2 iff I_a=I_b).
+    * K-2PT-STRUCT(1) ("I_b = R"): NOT proved in deskK (its argument is false);
+      it is exactly the open K-2PT-A.
+
+RECEIPTS (all numbers from code; run deskL_check.py to re-assert every one)
+  985   exact two-slot checks (n<=7)                       0 bad
+  5,925 exact one-slot checks (n<=7)                       0 bad
+  87,794 2+2 inequality configurations (n<=9)              0 bad
+  45,601 nested K-SLOT orientations (n<=9)                 0 bad
+  4,902  p(a,b)=1/2 cases -> I_a=I_b                       0 bad
+  4,870  L-U1 exact law checks (n<=9)                      0 bad
+  68,120 |Max|=2 posets at n<=9;  18 interior-free, all X(+)B3, p(a,b)=2/3,
+         Q-a good / Q-b bad 18/18
+  1,444,605 constructive triples (R,I_a,I_b) with |R|<=7 (= all |Max|=2 posets
+         with |Q|<=9): interior-free <=> A=empty, I_b=R, |U|=1, U=top
+         36 interior-free (= 2 x 18), 0 failures
+
+FILES
+  deskL-k2pt.md        the paper
+  deskL_lib.py         library (read-only reuse of deskK/deskJ/desk1/deskF/ideal_dp)
+  deskL_probe.py       P1 K-SLOT n<=7, P2 monotonicity, P3 2+2 refutation
+  deskL_22.py          2+2 candidate identities
+  deskL_cells.py       the 18 cells + census scans
+  deskL_verify.py      V1..V6 (L-SLOT, L-ONE, L-2+2, cells, constructive scans)
+  deskL_faces.py       F1..F5
+  deskL_faces2.py      F6 mechanism table, F7 K-SLOT n<=9, F8
+  deskL_faces3.py      F9..F12 mechanism + series sub-case
+  deskL_u1.py          L-U1 exact law
+  deskL_check.py       receipt checker (asserts every number quoted)
+  deskL_v5_7.json      the 1.44M-triple scan
+
+REPRODUCE
+  cd data/theattempt-1204e
+  python deskL_check.py          # ~1 min, must print ALL RECEIPT CHECKS PASS
+  python deskL_u1.py ; python deskL_faces3.py ; python deskL_faces.py
+  python deskL_faces2.py ; python deskL_verify.py    # (V5(7) adds ~5.5 min)
+
+SCOPE
+  No C-core runs; light Python only; exhaustive up to n=9.  The n<=12 census of
+  prior desks (zero interior-free non-block-chains) is cited, not re-run.
+  K-2PT, GAP-PEEL and the 1/3-2/3 equality case remain open.

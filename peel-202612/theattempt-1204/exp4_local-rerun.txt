@@ -1,0 +1,8 @@
+
+[n=5]
+  tight: pairs=720  P1=180  P2=180  P3=540  P4=540  P5=0  neither_P1_P2=360
+  nontight: pairs=2160  P1=660  P2=660  P3=1200  P4=1200  P5=1320  neither_P1_P2=960
+
+[n=6]
+  tight: pairs=8640  P1=2160  P2=2160  P3=6480  P4=6480  P5=0  neither_P1_P2=4320
+  nontight: pairs=77880  P1=26610  P2=26610  P3=48750  P4=48750  P5=51720  neither_P1_P2=28980

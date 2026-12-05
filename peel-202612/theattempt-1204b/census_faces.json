@@ -1,0 +1,71 @@
+[
+ {
+  "n": 9,
+  "records": 18,
+  "faces_ok": true,
+  "b3_hist": {
+   "1": 7,
+   "2": 10,
+   "3": 1
+  },
+  "totals": [
+   3,
+   9,
+   27
+  ],
+  "fair_counts": [
+   2,
+   4,
+   6
+  ],
+  "widths": [
+   2
+  ]
+ },
+ {
+  "n": 10,
+  "records": 27,
+  "faces_ok": true,
+  "b3_hist": {
+   "1": 8,
+   "2": 15,
+   "3": 4
+  },
+  "totals": [
+   3,
+   9,
+   27
+  ],
+  "fair_counts": [
+   2,
+   4,
+   6
+  ],
+  "widths": [
+   2
+  ]
+ },
+ {
+  "n": 11,
+  "records": 40,
+  "faces_ok": true,
+  "b3_hist": {
+   "1": 9,
+   "2": 21,
+   "3": 10
+  },
+  "totals": [
+   3,
+   9,
+   27
+  ],
+  "fair_counts": [
+   2,
+   4,
+   6
+  ],
+  "widths": [
+   2
+  ]
+ }
+]

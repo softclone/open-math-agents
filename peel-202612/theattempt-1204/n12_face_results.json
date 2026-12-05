@@ -1,0 +1,19 @@
+{
+ "level11_keys": 46749427,
+ "parents_sampled": 251,
+ "n12_children": 6000,
+ "sum_ref_leaves": 1357253432,
+ "sum_twin_leaves": 1357177078,
+ "leaf_reduction_weighted": 1.0,
+ "leaf_reduction_median": 1.0,
+ "leaf_reduction_mean": 5.39,
+ "frac_children_reduction_ge10": 0.1097,
+ "factorial_bomb_children_ge1e6": 47,
+ "factorial_bomb_ref_leaves": 718502400,
+ "canonical2_opt_us_per_call": 29.145,
+ "canonical2_opt_total_s": 0.1479,
+ "canonical2_opt_calls_timed": 5073,
+ "ref_calls_timed": 25,
+ "ref_us_per_call_tractable": 293118.644,
+ "timestamp": "2026-12-04T15:19:01"
+}

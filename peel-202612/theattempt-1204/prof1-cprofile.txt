@@ -1,0 +1,17 @@
+         2931010 function calls (2402088 primitive calls) in 0.865 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+   102992    0.311    0.000    0.419    0.000 C:\Users\user\shop4\scripts\peel_memo.py:81(leaf_code)
+543922/15000    0.182    0.000    0.601    0.000 C:\Users\user\shop4\scripts\peel_memo.py:93(rec)
+  1759274    0.125    0.000    0.125    0.000 {method 'bit_length' of 'int' objects}
+    15000    0.105    0.000    0.865    0.000 C:\Users\user\shop4\scripts\peel_memo.py:62(canonical)
+   135000    0.070    0.000    0.107    0.000 C:\Users\user\shop4\scripts\peel_memo.py:34(bits)
+    15000    0.037    0.000    0.144    0.000 C:\Users\user\shop4\scripts\peel_memo.py:40(up_masks)
+   235446    0.020    0.000    0.020    0.000 {method 'append' of 'list' objects}
+   109375    0.008    0.000    0.008    0.000 {built-in method builtins.len}
+    15000    0.007    0.000    0.007    0.000 {built-in method builtins.sorted}
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+
+

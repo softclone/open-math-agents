@@ -1,0 +1,89 @@
+[
+ {
+  "n": 10,
+  "records": 27,
+  "distinct": 27,
+  "one_good": 27,
+  "zero": 0,
+  "multi": 0,
+  "good_tight": 26,
+  "good_chain": 1,
+  "bad_deletions": 9,
+  "role_hist": {
+   "B1": 7,
+   "free": 10,
+   "p": 7,
+   "q": 3
+  },
+  "role_parent_BC": {
+   "B1": {
+    "BC": 7,
+    "notBC": 0
+   },
+   "free": {
+    "BC": 10,
+    "notBC": 0
+   },
+   "p": {
+    "BC": 0,
+    "notBC": 7
+   },
+   "q": {
+    "BC": 0,
+    "notBC": 3
+   }
+  },
+  "parent_rel_min": 32,
+  "parent_rel_max": 35,
+  "parent_rel_hist": {
+   "32": 8,
+   "33": 5,
+   "34": 9,
+   "35": 5
+  }
+ },
+ {
+  "n": 11,
+  "records": 40,
+  "distinct": 40,
+  "one_good": 40,
+  "zero": 0,
+  "multi": 0,
+  "good_tight": 39,
+  "good_chain": 1,
+  "bad_deletions": 13,
+  "role_hist": {
+   "B1": 11,
+   "free": 11,
+   "q": 8,
+   "p": 10
+  },
+  "role_parent_BC": {
+   "B1": {
+    "BC": 11,
+    "notBC": 0
+   },
+   "free": {
+    "BC": 11,
+    "notBC": 0
+   },
+   "q": {
+    "BC": 0,
+    "notBC": 8
+   },
+   "p": {
+    "BC": 0,
+    "notBC": 10
+   }
+  },
+  "parent_rel_min": 40,
+  "parent_rel_max": 44,
+  "parent_rel_hist": {
+   "40": 4,
+   "41": 9,
+   "42": 13,
+   "43": 13,
+   "44": 1
+  }
+ }
+]

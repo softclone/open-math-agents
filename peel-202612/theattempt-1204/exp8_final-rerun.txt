@@ -1,0 +1,46 @@
+(a) level dictionary
+   n= 3: block vectors= 1  dict-minus-chain= 1  equal=True   [x^(n-1)]A-1=1  c(n)-1=1
+   n= 4: block vectors= 2  dict-minus-chain= 2  equal=True   [x^(n-1)]A-1=2  c(n)-1=2
+   n= 5: block vectors= 3  dict-minus-chain= 3  equal=True   [x^(n-1)]A-1=3  c(n)-1=3
+   n= 6: block vectors= 5  dict-minus-chain= 5  equal=True   [x^(n-1)]A-1=5  c(n)-1=5
+   n= 7: block vectors= 8  dict-minus-chain= 8  equal=True   [x^(n-1)]A-1=8  c(n)-1=8
+   n= 8: block vectors=12  dict-minus-chain=12  equal=True   [x^(n-1)]A-1=12  c(n)-1=12
+   n= 9: block vectors=18  dict-minus-chain=18  equal=True   [x^(n-1)]A-1=18  c(n)-1=18
+   n=10: block vectors=27  dict-minus-chain=27  equal=True   [x^(n-1)]A-1=27  c(n)-1=27
+   n=11: block vectors=40  dict-minus-chain=40  equal=True   [x^(n-1)]A-1=40  c(n)-1=40
+
+(b) escape class vs data/peel-escape-families.json
+   n=8: mine=[(1, 2, 2, 2, 1)]
+         json=[(1, 2, 2, 2, 1)]   equal=True
+      [1, 2, 2, 2, 1]: e=8 width=2 aut=8 #interior=3 p=['1/2'] tight=False boundary=0
+   n=9: mine=[(1, 1, 2, 2, 2, 1), (1, 2, 2, 1, 2, 1), (1, 2, 2, 2, 1, 1)]
+         json=[(1, 1, 2, 2, 2, 1), (1, 2, 2, 1, 2, 1), (1, 2, 2, 2, 1, 1)]   equal=True
+      [1, 1, 2, 2, 2, 1]: e=8 width=2 aut=8 #interior=3 p=['1/2'] tight=False boundary=0
+      [1, 2, 2, 1, 2, 1]: e=8 width=2 aut=8 #interior=3 p=['1/2'] tight=False boundary=0
+      [1, 2, 2, 2, 1, 1]: e=8 width=2 aut=8 #interior=3 p=['1/2'] tight=False boundary=0
+
+(c) |Aut| per level
+   n= 8: |E|= 1  histogram={8: 1}
+   n= 9: |E|= 3  histogram={8: 3}
+   n=10: |E|= 7  histogram={8: 6, 16: 1}
+   n=11: |E|=15  histogram={8: 10, 16: 5}
+
+(d) n=6 labeled: all-extreme => width <= 2
+   all-extreme labeled posets=4320  width>2: 0
+
+(e) odd-order rigidity lemma: no S subset of {1..k-1} with exactly one of each pair
+    {j,k-j} satisfying (i) every triple summing to k meets S and (ii) no triple of S sums to k
+   k= 5: #triples=  6  valid S: 0
+   k= 7: #triples= 15  valid S: 0
+   k= 9: #triples= 28  valid S: 0
+   k=11: #triples= 45  valid S: 0
+   k=13: #triples= 66  valid S: 0
+   k=15: #triples= 91  valid S: 0
+   k=17: #triples=120  valid S: 0
+   k=19: #triples=153  valid S: 0
+   k=21: #triples=190  valid S: 0
+   k=23: #triples=231  valid S: 0
+   k=25: #triples=276  valid S: 0
+   k=27: #triples=325  valid S: 0
+   k=29: #triples=378  valid S: 0
+   k=31: #triples=435  valid S: 0

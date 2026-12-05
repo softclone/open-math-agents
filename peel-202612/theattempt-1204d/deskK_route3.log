@@ -1,0 +1,12 @@
+[R3a] 58 lists: posets with incomparable triple: 0
+[R3b scan] n=3: 1 posets w/ triple, min margin 1/2
+[R3b scan] n=4: 6 posets w/ triple, min margin 1/2
+[R3b scan] n=5: 37 posets w/ triple, min margin 5/11
+[R3b scan] n=6: 243 posets w/ triple, min margin 11/26
+[R3b scan] n=7: 1820 posets w/ triple, min margin 25/71
+[R3b scan] n=8: 16288 posets w/ triple, min margin 31/103
+[R3b scan] global min margin 31/103 at {'n': 8, 'down': [0, 181, 177, 128, 128, 1, 136, 0], 'witness': (0, 4, 6, '175/103')}
+[R3b fam] F1_chaink_par_antichain2: deltas ['1/2', '1/2', '1/2', '1/2', '1/2', '1/2']
+[R3b fam] F4_antichain_m: deltas ['1/2', '1/2', '1/2', '1/2', '1/2']
+[R3b fam] F5_B3_ser_chaink: deltas ['None', 'None', 'None', 'None', 'None', 'None', 'None']
+[done] deskK_route3.json in 3.4 s

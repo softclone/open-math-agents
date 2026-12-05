@@ -1,0 +1,52 @@
+F6 mechanism table: {
+"|U|=0,Utop=False": {
+"n": 405,
+"ifree": 0,
+"min_int": 1,
+"pab2_3": 0
+},
+"|U|=1,Utop=False": {
+"n": 827,
+"ifree": 0,
+"min_int": 2,
+"pab2_3": 0
+},
+"|U|=1,Utop=True": {
+"n": 88,
+"ifree": 12,
+"min_int": 0,
+"pab2_3": 88
+},
+"|U|=2,Utop=False": {
+"n": 1304,
+"ifree": 0,
+"min_int": 1,
+"pab2_3": 92
+},
+"|U|=3,Utop=False": {
+"n": 1416,
+"ifree": 0,
+"min_int": 1,
+"pab2_3": 58
+},
+"|U|=4,Utop=False": {
+"n": 1222,
+"ifree": 0,
+"min_int": 1,
+"pab2_3": 0
+},
+"|U|=5,Utop=False": {
+"n": 797,
+"ifree": 0,
+"min_int": 2,
+"pab2_3": 0
+},
+"|U|=6,Utop=False": {
+"n": 318,
+"ifree": 0,
+"min_int": 2,
+"pab2_3": 0
+}
+}
+F7 {'nested': 45601, 'viol': 0, 'eq_cases': 4902, 'eq_viol': 0, 'p_gt_half_orients': 64392}
+F8 {'checked': 405, 'bad': 0}

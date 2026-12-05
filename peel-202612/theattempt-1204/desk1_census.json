@@ -1,0 +1,414 @@
+{
+  "recognizer": {
+    "checked": 86,
+    "bad": 0
+  },
+  "dp_vs_brute": {
+    "checked": 405,
+    "mismatch": 0
+  },
+  "census": {
+    "1": {
+      "posets": 1,
+      "A000112": 1,
+      "count_ok": true,
+      "tight": 0,
+      "block": 0,
+      "interiorfree": 1,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [],
+      "min_delta_nonblock": null,
+      "tight_reps": []
+    },
+    "2": {
+      "posets": 2,
+      "A000112": 2,
+      "count_ok": true,
+      "tight": 0,
+      "block": 0,
+      "interiorfree": 1,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [],
+      "min_delta_nonblock": "1/2",
+      "tight_reps": []
+    },
+    "3": {
+      "posets": 5,
+      "A000112": 5,
+      "count_ok": true,
+      "tight": 1,
+      "block": 1,
+      "interiorfree": 2,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [
+        2
+      ],
+      "min_delta_nonblock": "1/2",
+      "tight_reps": [
+        [
+          4,
+          0,
+          0
+        ]
+      ]
+    },
+    "4": {
+      "posets": 16,
+      "A000112": 16,
+      "count_ok": true,
+      "tight": 2,
+      "block": 2,
+      "interiorfree": 3,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [
+        2
+      ],
+      "min_delta_nonblock": "2/5",
+      "tight_reps": [
+        [
+          12,
+          8,
+          8,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    "5": {
+      "posets": 63,
+      "A000112": 63,
+      "count_ok": true,
+      "tight": 3,
+      "block": 3,
+      "interiorfree": 4,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [
+        2
+      ],
+      "min_delta_nonblock": "4/11",
+      "tight_reps": [
+        [
+          28,
+          24,
+          24,
+          16,
+          0
+        ],
+        [
+          12,
+          8,
+          8,
+          0,
+          15
+        ],
+        [
+          4,
+          0,
+          0,
+          23,
+          7
+        ]
+      ]
+    },
+    "6": {
+      "posets": 318,
+      "A000112": 318,
+      "count_ok": true,
+      "tight": 5,
+      "block": 5,
+      "interiorfree": 6,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [
+        2
+      ],
+      "min_delta_nonblock": "5/14",
+      "tight_reps": [
+        [
+          60,
+          56,
+          56,
+          32,
+          0,
+          0
+        ],
+        [
+          60,
+          56,
+          56,
+          48,
+          32,
+          0
+        ],
+        [
+          28,
+          24,
+          24,
+          16,
+          0,
+          31
+        ],
+        [
+          12,
+          8,
+          8,
+          0,
+          47,
+          15
+        ],
+        [
+          4,
+          0,
+          0,
+          55,
+          39,
+          7
+        ]
+      ]
+    },
+    "7": {
+      "posets": 2045,
+      "A000112": 2045,
+      "count_ok": true,
+      "tight": 8,
+      "block": 8,
+      "interiorfree": 9,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [
+        2
+      ],
+      "min_delta_nonblock": "5/14",
+      "tight_reps": [
+        [
+          124,
+          120,
+          120,
+          96,
+          64,
+          64,
+          0
+        ],
+        [
+          124,
+          120,
+          120,
+          32,
+          0,
+          0,
+          56
+        ],
+        [
+          60,
+          56,
+          56,
+          32,
+          0,
+          0,
+          63
+        ],
+        [
+          124,
+          120,
+          120,
+          112,
+          96,
+          64,
+          0
+        ],
+        [
+          60,
+          56,
+          56,
+          48,
+          32,
+          0,
+          63
+        ],
+        [
+          28,
+          24,
+          24,
+          16,
+          0,
+          95,
+          31
+        ],
+        [
+          12,
+          8,
+          8,
+          0,
+          111,
+          79,
+          15
+        ],
+        [
+          4,
+          0,
+          0,
+          119,
+          103,
+          71,
+          7
+        ]
+      ]
+    },
+    "8": {
+      "posets": 16999,
+      "A000112": 16999,
+      "count_ok": true,
+      "tight": 12,
+      "block": 12,
+      "interiorfree": 13,
+      "T1_violations": 0,
+      "star_violations": 0,
+      "tight_widths": [
+        2
+      ],
+      "min_delta_nonblock": "16/45",
+      "tight_reps": [
+        [
+          252,
+          248,
+          248,
+          224,
+          192,
+          192,
+          128,
+          0
+        ],
+        [
+          252,
+          248,
+          248,
+          96,
+          64,
+          64,
+          0,
+          120
+        ],
+        [
+          124,
+          120,
+          120,
+          96,
+          64,
+          64,
+          0,
+          127
+        ],
+        [
+          252,
+          248,
+          248,
+          32,
+          0,
+          0,
+          184,
+          56
+        ],
+        [
+          124,
+          120,
+          120,
+          32,
+          0,
+          0,
+          56,
+          127
+        ],
+        [
+          60,
+          56,
+          56,
+          32,
+          0,
+          0,
+          191,
+          63
+        ],
+        [
+          252,
+          248,
+          248,
+          240,
+          224,
+          192,
+          128,
+          0
+        ],
+        [
+          124,
+          120,
+          120,
+          112,
+          96,
+          64,
+          0,
+          127
+        ],
+        [
+          60,
+          56,
+          56,
+          48,
+          32,
+          0,
+          191,
+          63
+        ],
+        [
+          28,
+          24,
+          24,
+          16,
+          0,
+          223,
+          159,
+          31
+        ],
+        [
+          12,
+          8,
+          8,
+          0,
+          239,
+          207,
+          143,
+          15
+        ],
+        [
+          4,
+          0,
+          0,
+          247,
+          231,
+          199,
+          135,
+          7
+        ]
+      ]
+    }
+  },
+  "tight_by_n": {
+    "1": 0,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 3,
+    "6": 5,
+    "7": 8,
+    "8": 12
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "level8_parents": 16999,
+ "V1_children": 110076,
+ "V1_canonical_mismatches": 0,
+ "V1_expand_mismatches": 0,
+ "V1_pass": true,
+ "V2_n9_ref_us": 21.98,
+ "V2_n9_opt_us": 15.651,
+ "V2_n9_speedup": 1.404,
+ "V3_mid_children": 100,
+ "V3_mid_mismatches": 0,
+ "V3_mid_ref_us": 143525.52,
+ "V3_mid_opt_us": 30.72,
+ "V3_mid_speedup": 4671.75,
+ "V3_bomb_calls": 10,
+ "V3_bomb_opt_us": 11.68,
+ "V3_bomb_ref_leaves_median": 3628800,
+ "timestamp": "2026-12-04T15:23:49"
+}

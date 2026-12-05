@@ -1,0 +1,32 @@
+[
+ {
+  "label": "n10",
+  "k": 9,
+  "records": 27,
+  "distinct_Q": 27,
+  "all_block_model": true,
+  "parents_BC": false,
+  "one_good": 27,
+  "zero": 0,
+  "multi": 0,
+  "good_tight": 26,
+  "good_chain": 1,
+  "bad_deletions": 9,
+  "parent_is_maxdel": 6
+ },
+ {
+  "label": "n11",
+  "k": 10,
+  "records": 40,
+  "distinct_Q": 40,
+  "all_block_model": true,
+  "parents_BC": false,
+  "one_good": 40,
+  "zero": 0,
+  "multi": 0,
+  "good_tight": 39,
+  "good_chain": 1,
+  "bad_deletions": 13,
+  "parent_is_maxdel": 8
+ }
+]

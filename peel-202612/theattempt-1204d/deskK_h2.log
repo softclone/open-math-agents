@@ -1,0 +1,4 @@
+[H2a] lists height hist {'1': 1, '2': 2, '3': 3, '4': 5, '5': 8, '6': 13, '7': 17, '8': 8, '9': 1} ; height<=2 interior-free (census n<=9): 3
+[H2b] |Max|=2 cases 18 ; max{b} 18 b>R 18 Ia⊊R 18 Q-a=R+B1 18 ifree-equiv 18 bad 0
+[H2c] height-2 posets n<=9: 3028 interior-free 2 width hist {'1': 1, '2': 6, '3': 33, '4': 282, '5': 1700, '6': 839, '7': 152, '8': 15} core 1905
+[done] deskK_h2.json in 5.0 s

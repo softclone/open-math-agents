@@ -1,0 +1,32 @@
+{
+ "10": {
+  "sampled": 60,
+  "mismatches": 0,
+  "us": {
+   "ideal_face": 287.83,
+   "ideal_face2": 241.12,
+   "bitset2": 158.6
+  },
+  "speedup": 1.81
+ },
+ "11": {
+  "sampled": 60,
+  "mismatches": 0,
+  "us": {
+   "ideal_face": 512.64,
+   "ideal_face2": 427.68,
+   "bitset2": 249.21
+  },
+  "speedup": 2.06
+ },
+ "12": {
+  "sampled": 60,
+  "mismatches": 0,
+  "us": {
+   "ideal_face": 1097.84,
+   "ideal_face2": 1001.92,
+   "bitset2": 599.23
+  },
+  "speedup": 1.83
+ }
+}

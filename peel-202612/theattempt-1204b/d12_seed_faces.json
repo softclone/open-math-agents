@@ -1,0 +1,32 @@
+{
+ "s1": {
+  "records": 59,
+  "distinct": 59,
+  "parent_idx_min": 43996548,
+  "parent_idx_max": 46749426,
+  "outside_slice5": 0,
+  "rel_min": 49,
+  "rel_max": 55,
+  "roles": {
+   "free": 15,
+   "B1": 10,
+   "q": 22,
+   "p": 12
+  }
+ },
+ "s2": {
+  "records": 59,
+  "distinct": 59,
+  "parent_idx_min": 43996526,
+  "parent_idx_max": 46749425,
+  "outside_slice5": 0,
+  "rel_min": 48,
+  "rel_max": 54,
+  "roles": {
+   "q": 22,
+   "B1": 14,
+   "free": 17,
+   "p": 6
+  }
+ }
+}

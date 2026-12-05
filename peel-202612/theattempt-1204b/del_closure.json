@@ -1,0 +1,82 @@
+[
+ {
+  "n": 3,
+  "pairs": 3,
+  "distinct": 2,
+  "in_BC": 1,
+  "in_tight": 0,
+  "nonBC": 1
+ },
+ {
+  "n": 4,
+  "pairs": 8,
+  "distinct": 4,
+  "in_BC": 2,
+  "in_tight": 1,
+  "nonBC": 2
+ },
+ {
+  "n": 5,
+  "pairs": 15,
+  "distinct": 6,
+  "in_BC": 3,
+  "in_tight": 2,
+  "nonBC": 3
+ },
+ {
+  "n": 6,
+  "pairs": 30,
+  "distinct": 10,
+  "in_BC": 4,
+  "in_tight": 3,
+  "nonBC": 6
+ },
+ {
+  "n": 7,
+  "pairs": 56,
+  "distinct": 17,
+  "in_BC": 6,
+  "in_tight": 5,
+  "nonBC": 11
+ },
+ {
+  "n": 8,
+  "pairs": 96,
+  "distinct": 27,
+  "in_BC": 9,
+  "in_tight": 8,
+  "nonBC": 18
+ },
+ {
+  "n": 9,
+  "pairs": 162,
+  "distinct": 43,
+  "in_BC": 13,
+  "in_tight": 12,
+  "nonBC": 30
+ },
+ {
+  "n": 10,
+  "pairs": 270,
+  "distinct": 69,
+  "in_BC": 19,
+  "in_tight": 18,
+  "nonBC": 50
+ },
+ {
+  "n": 11,
+  "pairs": 440,
+  "distinct": 109,
+  "in_BC": 28,
+  "in_tight": 27,
+  "nonBC": 81
+ },
+ {
+  "n": 12,
+  "pairs": 708,
+  "distinct": 171,
+  "in_BC": 41,
+  "in_tight": 40,
+  "nonBC": 130
+ }
+]

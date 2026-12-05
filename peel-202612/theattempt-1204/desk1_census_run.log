@@ -1,0 +1,11 @@
+Recognizer vs constructor: checked=86 bad=0
+DP vs brute force: checked=405 mismatch=0
+n=1 posets=1 ok=True tight=0 block=0 interiorfree=1 T1bad=0 starbad=0 tightwidths=[] min_delta_nonblock=None
+n=2 posets=2 ok=True tight=0 block=0 interiorfree=1 T1bad=0 starbad=0 tightwidths=[] min_delta_nonblock=1/2
+n=3 posets=5 ok=True tight=1 block=1 interiorfree=2 T1bad=0 starbad=0 tightwidths=[2] min_delta_nonblock=1/2
+n=4 posets=16 ok=True tight=2 block=2 interiorfree=3 T1bad=0 starbad=0 tightwidths=[2] min_delta_nonblock=2/5
+n=5 posets=63 ok=True tight=3 block=3 interiorfree=4 T1bad=0 starbad=0 tightwidths=[2] min_delta_nonblock=4/11
+n=6 posets=318 ok=True tight=5 block=5 interiorfree=6 T1bad=0 starbad=0 tightwidths=[2] min_delta_nonblock=5/14
+n=7 posets=2045 ok=True tight=8 block=8 interiorfree=9 T1bad=0 starbad=0 tightwidths=[2] min_delta_nonblock=5/14
+n=8 posets=16999 ok=True tight=12 block=12 interiorfree=13 T1bad=0 starbad=0 tightwidths=[2] min_delta_nonblock=16/45
+WROTE desk1_census.json

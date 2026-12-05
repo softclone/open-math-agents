@@ -1,0 +1,4 @@
+[from9] loaded 183231 level-9 reps in 0.02s
+[orbit n=10] parents=183231 raw=28551565 orbits=23738557 accepted=2567284 A000112=2567284 raw/acc=11.12 h1cmp=69549825 iso=740686 iso_s=60.63 aut_nontriv=151846/183231 aut_s=5.93 600.56s (25.3us/orbit)
+saved -> C:\Users\user\shop4\data\theattempt-1204\desk3-orbit-faces.json  ok=True
+EXIT=0

@@ -1,0 +1,4 @@
+[R2 lists] deletions 76 identity ok 76 bad 0 ; created pairs 18 nonboundary 0 ; bad deletions 18 ; z* good 18 bad 0
+[R2c] census n<=8: 19448 posets; created 25819 nonboundary 25819 smallest {'n': 5, 'down': [24, 8, 8, 0, 0], 'z': 0, 'x': 1, 'y': 4, 'pQ': '2/9', 'pP': '3/8'}
+[R2d] mono(i) checked 86581 counterexamples 5 ; mono(ii) checked 52024 counterexamples 5
+[done] deskK_route2.json in 8.1 s

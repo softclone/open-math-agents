@@ -1,0 +1,13 @@
+{
+ "expand_n9_ref_us_per_parent": 140.98,
+ "expand_n9_opt_us_per_parent": 111.33,
+ "expand_n9_speedup": 1.266,
+ "expand_n12_parents": 300,
+ "expand_n12_ref_us_per_parent": 1204.94,
+ "expand_n12_opt_us_per_parent": 798.91,
+ "expand_n12_speedup": 1.508,
+ "memo_children": 21585,
+ "memo_child_tuple_hit_rate": 0.0,
+ "memo_child_tuple_unique": 21585,
+ "timestamp": "2026-12-04T15:33:22"
+}

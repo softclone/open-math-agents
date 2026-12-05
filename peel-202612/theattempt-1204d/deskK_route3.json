@@ -1,0 +1,327 @@
+{
+ "R3a_lists": {
+  "n_posets": 58,
+  "with_triple": 0,
+  "margins": []
+ },
+ "R3b_census_scan": {
+  "by_n": {
+   "3": {
+    "posets_with_triple": 1,
+    "min_margin": "1/2",
+    "witness": {
+     "down": [
+      0,
+      0,
+      0
+     ],
+     "witness": [
+      0,
+      1,
+      2,
+      "3/2"
+     ]
+    }
+   },
+   "4": {
+    "posets_with_triple": 6,
+    "min_margin": "1/2",
+    "witness": {
+     "down": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "witness": [
+      0,
+      1,
+      2,
+      "3/2"
+     ]
+    }
+   },
+   "5": {
+    "posets_with_triple": 37,
+    "min_margin": "5/11",
+    "witness": {
+     "down": [
+      8,
+      13,
+      0,
+      0,
+      8
+     ],
+     "witness": [
+      0,
+      2,
+      4,
+      "16/11"
+     ]
+    }
+   },
+   "6": {
+    "posets_with_triple": 243,
+    "min_margin": "11/26",
+    "witness": {
+     "down": [
+      0,
+      53,
+      1,
+      16,
+      0,
+      16
+     ],
+     "witness": [
+      0,
+      3,
+      5,
+      "37/26"
+     ]
+    }
+   },
+   "7": {
+    "posets_with_triple": 1820,
+    "min_margin": "25/71",
+    "witness": {
+     "down": [
+      0,
+      53,
+      1,
+      80,
+      0,
+      16,
+      16
+     ],
+     "witness": [
+      0,
+      3,
+      5,
+      "96/71"
+     ]
+    }
+   },
+   "8": {
+    "posets_with_triple": 16288,
+    "min_margin": "31/103",
+    "witness": {
+     "down": [
+      0,
+      181,
+      177,
+      128,
+      128,
+      1,
+      136,
+      0
+     ],
+     "witness": [
+      0,
+      4,
+      6,
+      "175/103"
+     ]
+    }
+   }
+  },
+  "global_min": "31/103",
+  "global_witness": {
+   "n": 8,
+   "down": [
+    0,
+    181,
+    177,
+    128,
+    128,
+    1,
+    136,
+    0
+   ],
+   "witness": [
+    0,
+    4,
+    6,
+    "175/103"
+   ]
+  }
+ },
+ "R3b_families": {
+  "F1_chaink_par_antichain2": [
+   {
+    "k": 1,
+    "n": 3,
+    "delta": "1/2",
+    "witness": [
+     0,
+     1,
+     2,
+     "3/2"
+    ]
+   },
+   {
+    "k": 2,
+    "n": 4,
+    "delta": "1/2",
+    "witness": [
+     0,
+     2,
+     3,
+     "3/2"
+    ]
+   },
+   {
+    "k": 3,
+    "n": 5,
+    "delta": "1/2",
+    "witness": [
+     0,
+     3,
+     4,
+     "3/2"
+    ]
+   },
+   {
+    "k": 4,
+    "n": 6,
+    "delta": "1/2",
+    "witness": [
+     0,
+     4,
+     5,
+     "3/2"
+    ]
+   },
+   {
+    "k": 5,
+    "n": 7,
+    "delta": "1/2",
+    "witness": [
+     0,
+     5,
+     6,
+     "3/2"
+    ]
+   },
+   {
+    "k": 6,
+    "n": 8,
+    "delta": "1/2",
+    "witness": [
+     0,
+     6,
+     7,
+     "3/2"
+    ]
+   }
+  ],
+  "F4_antichain_m": [
+   {
+    "m": 3,
+    "delta": "1/2",
+    "witness": [
+     0,
+     1,
+     2,
+     "3/2"
+    ]
+   },
+   {
+    "m": 4,
+    "delta": "1/2",
+    "witness": [
+     0,
+     1,
+     2,
+     "3/2"
+    ]
+   },
+   {
+    "m": 5,
+    "delta": "1/2",
+    "witness": [
+     0,
+     1,
+     2,
+     "3/2"
+    ]
+   },
+   {
+    "m": 6,
+    "delta": "1/2",
+    "witness": [
+     0,
+     1,
+     2,
+     "3/2"
+    ]
+   },
+   {
+    "m": 7,
+    "delta": "1/2",
+    "witness": [
+     0,
+     1,
+     2,
+     "3/2"
+    ]
+   }
+  ],
+  "F5_B3_ser_chaink": [
+   {
+    "k": 0,
+    "n": 3,
+    "delta": "None",
+    "witness": null,
+    "interior_free": true
+   },
+   {
+    "k": 1,
+    "n": 4,
+    "delta": "None",
+    "witness": null,
+    "interior_free": true
+   },
+   {
+    "k": 2,
+    "n": 5,
+    "delta": "None",
+    "witness": null,
+    "interior_free": true
+   },
+   {
+    "k": 3,
+    "n": 6,
+    "delta": "None",
+    "witness": null,
+    "interior_free": true
+   },
+   {
+    "k": 4,
+    "n": 7,
+    "delta": "None",
+    "witness": null,
+    "interior_free": true
+   },
+   {
+    "k": 5,
+    "n": 8,
+    "delta": "None",
+    "witness": null,
+    "interior_free": true
+   },
+   {
+    "k": 6,
+    "n": 9,
+    "delta": "None",
+    "witness": null,
+    "interior_free": true
+   }
+  ]
+ },
+ "R3c_verdict": {
+  "universal_positive_margin": false,
+  "evidence": "census min cyclic margin strictly decreases with n: n=3:1/2, n=4:1/2, n=5:5/11, n=6:11/26, n=7:25/71, n=8:31/103 (global witness n=8, S=175/103). Trend -> 0; no positive lower bound is visible. Antichain_m and chain_k\u2294antichain2 have CONSTANT margin 1/2 (S=3/2), so the ->0 direction is the near-cyclic width>=3 posets, not the wide-antichain ones.",
+  "consequence": "Route 3 cannot bound the cyclic margin away from 0 on general posets. Interior-free posets have width<=2 (no incomparable triple) so the margin is VACUOUS there; a quantitative peel proof would need a different functional."
+ },
+ "seconds": 3.4
+}

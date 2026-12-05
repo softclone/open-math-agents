@@ -1,0 +1,23 @@
+{
+ "live_chunks_logged": 53,
+ "live_chunk_s_mean": 329.62,
+ "live_chunk_s_median": 245.39,
+ "live_chunk_s_min": 108.68,
+ "live_chunk_s_max": 1229.974,
+ "live_raw_per_chunk_mean": 1961783.7,
+ "live_raw_per_parent": 490.45,
+ "proj_ref_wall_hours": 178.31,
+ "proj_ref_wall_days": 7.43,
+ "level11_keys": 46749427,
+ "opt_sample_parents": 480,
+ "opt_sample_children": 157590,
+ "opt_children_per_parent": 328.31,
+ "opt_canon_us_per_child": 35.824,
+ "opt_cpu_us_per_parent": 12661.29,
+ "proj_opt_chunk_s_mean": 50.645,
+ "proj_opt_wall_hours": 27.398,
+ "proj_opt_wall_minutes": 1643.86,
+ "proj_wall_speedup": 6.51,
+ "proj_chunk_speedup": 6.51,
+ "timestamp": "2026-12-04T15:32:16"
+}

@@ -1,0 +1,19 @@
+deskH receipt  generated 2026-12-04 17:53:27
+t(n) n=3..12: [1, 2, 3, 5, 8, 12, 18, 27, 40, 59]
+A000112 gate: {9: 183231, 10: 2567284, 11: 46749427, 12: 1104891746}
+Del(BC12): pairs=708 distinct=171 idx=[43996526,46749426] outside_slice5=0
+forms sha256 s1=49664e307f5a38aeec46a50a44db7d53125d4ecc3bd675196bb284744c8094e3
+forms sha256 s2=49664e307f5a38aeec46a50a44db7d53125d4ecc3bd675196bb284744c8094e3
+checks:
+  PASS  t(n)=c(n)-1 n=3..12
+  PASS  extension tight counts reproduce t(n+1)
+  PASS  no unexplained tight extension
+  PASS  census distinct forms 10/11/12
+  PASS  one good maximal deletion 10/11/12
+  PASS  zero/multi good = 0
+  PASS  element deletions 0 violations
+  PASS  s1 forms == s2 forms
+  PASS  Del(BC12) 171 forms, 708 pairs
+  PASS  all Del in slice 5
+  PASS  form files byte-identical
+ALL PASS = True

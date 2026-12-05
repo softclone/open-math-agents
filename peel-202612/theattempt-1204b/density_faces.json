@@ -1,0 +1,122 @@
+{
+ "del_BC12": 171,
+ "del_deletions": 708,
+ "del_max_idx": 46749426,
+ "del_min_idx": 43996526,
+ "file_rows": 46749427,
+ "slice5_start": 38957855,
+ "slice5_rows": 7791572,
+ "del_span_rows": 2752901,
+ "del_frac_of_file": 0.05888630463855739,
+ "slice5_frac": 0.1666666844921971,
+ "eligible": 6402,
+ "tight_per_parent": 1.2620475540801815e-06,
+ "tight_per_eligible": 0.009215870040612308,
+ "tight_per_del": 0.34502923976608185,
+ "seed_s1_slice5_accepted": 168131951,
+ "seed_s2_slice5_accepted": 168488063,
+ "seed_delta": 356112,
+ "seed_delta_frac": 0.0021180507207699028,
+ "rows": [
+  {
+   "n": 3,
+   "t": 1,
+   "c": 2,
+   "all": 5,
+   "density": 0.2,
+   "tight_over_BC": 0.5,
+   "growth": null,
+   "excess_over_golden": null
+  },
+  {
+   "n": 4,
+   "t": 2,
+   "c": 3,
+   "all": 16,
+   "density": 0.125,
+   "tight_over_BC": 0.6666666666666666,
+   "growth": 2.0,
+   "excess_over_golden": 0.5344287681232318
+  },
+  {
+   "n": 5,
+   "t": 3,
+   "c": 4,
+   "all": 63,
+   "density": 0.047619047619047616,
+   "tight_over_BC": 0.75,
+   "growth": 1.5,
+   "excess_over_golden": 0.03442876812323181
+  },
+  {
+   "n": 6,
+   "t": 5,
+   "c": 6,
+   "all": 318,
+   "density": 0.015723270440251572,
+   "tight_over_BC": 0.8333333333333334,
+   "growth": 1.6666666666666667,
+   "excess_over_golden": 0.20109543478989855
+  },
+  {
+   "n": 7,
+   "t": 8,
+   "c": 9,
+   "all": 2045,
+   "density": 0.003911980440097799,
+   "tight_over_BC": 0.8888888888888888,
+   "growth": 1.6,
+   "excess_over_golden": 0.1344287681232319
+  },
+  {
+   "n": 8,
+   "t": 12,
+   "c": 13,
+   "all": 16999,
+   "density": 0.0007059238778751692,
+   "tight_over_BC": 0.9230769230769231,
+   "growth": 1.5,
+   "excess_over_golden": 0.03442876812323181
+  },
+  {
+   "n": 9,
+   "t": 18,
+   "c": 19,
+   "all": 183231,
+   "density": 9.823665209489661e-05,
+   "tight_over_BC": 0.9473684210526315,
+   "growth": 1.5,
+   "excess_over_golden": 0.03442876812323181
+  },
+  {
+   "n": 10,
+   "t": 27,
+   "c": 28,
+   "all": 2567284,
+   "density": 1.0516950987892262e-05,
+   "tight_over_BC": 0.9642857142857143,
+   "growth": 1.5,
+   "excess_over_golden": 0.03442876812323181
+  },
+  {
+   "n": 11,
+   "t": 40,
+   "c": 41,
+   "all": 46749427,
+   "density": 8.556254603933434e-07,
+   "tight_over_BC": 0.975609756097561,
+   "growth": 1.4814814814814814,
+   "excess_over_golden": 0.01591024960471321
+  },
+  {
+   "n": 12,
+   "t": 59,
+   "c": 60,
+   "all": 1104891746,
+   "density": 5.3398896510536516e-08,
+   "tight_over_BC": 0.9833333333333333,
+   "growth": 1.475,
+   "excess_over_golden": 0.009428768123231901
+  }
+ ]
+}

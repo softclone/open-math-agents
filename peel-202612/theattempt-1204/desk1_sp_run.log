@@ -1,0 +1,22 @@
+SP n=2 count=2 tight=0 block=0 interiorfree=1 T1bad=0 starbad=0
+SP n=3 count=5 tight=1 block=1 interiorfree=2 T1bad=0 starbad=0
+SP n=4 count=15 tight=2 block=2 interiorfree=3 T1bad=0 starbad=0
+SP n=5 count=48 tight=3 block=3 interiorfree=4 T1bad=0 starbad=0
+SP n=6 count=167 tight=5 block=5 interiorfree=6 T1bad=0 starbad=0
+SP n=7 count=602 tight=8 block=8 interiorfree=9 T1bad=0 starbad=0
+SP n=8 count=2256 tight=12 block=12 interiorfree=13 T1bad=0 starbad=0
+SP n=9 count=8660 tight=18 block=18 interiorfree=19 T1bad=0 starbad=0
+Lemma X: pairs_checked=1015 violations=0
+Inheritance (series+parallel within-factor): checked=2654 bad=0
+B3 = C2 ⊔ C1           n=3 e=3 delta=1/3 tight=True width=2 fair=[(0, 2, '2/3'), (1, 2, '1/3')] interior=[]
+C2 (chain2)            n=2 e=1 delta=0 tight=False width=1 fair=[] interior=[]
+C3 ⊔ C1                n=4 e=4 delta=1/2 tight=False width=2 fair=[(1, 3, '1/2')] interior=[(1, 3, '1/2')]
+B3 ⊔ C1                n=4 e=12 delta=1/2 tight=False width=3 fair=[(0, 2, '2/3'), (0, 3, '2/3'), (1, 2, '1/3'), (1, 3, '1/3'), (2, 3, '1/2')] interior=[(2, 3, '1/2')]
+N poset                n=4 e=5 delta=2/5 tight=False width=2 fair=[(0, 2, '2/5'), (1, 3, '2/5')] interior=[(0, 2, '2/5'), (1, 3, '2/5')]
+triangle (V dual)      n=3 e=2 delta=1/2 tight=False width=2 fair=[(0, 1, '1/2')] interior=[(0, 1, '1/2')]
+S3 standard example    n=6 e=48 delta=1/2 tight=False width=3 fair=[(0, 1, '1/2'), (0, 2, '1/2'), (1, 2, '1/2'), (3, 4, '1/2'), (3, 5, '1/2'), (4, 5, '1/2')] interior=[(0, 1, '1/2'), (0, 2, '1/2'), (1, 2, '1/2'), (3, 4, '1/2'), (3, 5, '1/2'), (4, 5, '1/2')]
+2+2                    n=4 e=6 delta=1/2 tight=False width=2 fair=[(0, 2, '1/2'), (1, 3, '1/2')] interior=[(0, 2, '1/2'), (1, 3, '1/2')]
+antichain3             n=3 e=6 delta=1/2 tight=False width=3 fair=[(0, 1, '1/2'), (0, 2, '1/2'), (1, 2, '1/2')] interior=[(0, 1, '1/2'), (0, 2, '1/2'), (1, 2, '1/2')]
+B3 ⊕ B3                n=6 e=9 delta=1/3 tight=True width=2 fair=[(0, 2, '2/3'), (1, 2, '1/3'), (3, 5, '2/3'), (4, 5, '1/3')] interior=[]
+DEF C2: ideal c=1/3=1/3 fair=True | extension e=1 fair=0 tight=False
+WROTE desk1_sp.json

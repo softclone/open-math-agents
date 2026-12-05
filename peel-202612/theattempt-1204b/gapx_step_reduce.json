@@ -1,0 +1,24 @@
+{
+  "STEP1": {
+    "worst": "80/243",
+    "arg": [
+      6,
+      2
+    ],
+    "ok": true
+  },
+  "STEP2": {
+    "checks": 54900,
+    "violations": 0,
+    "bad": []
+  },
+  "joint": {
+    "worst": "367524/1144055",
+    "arg": [
+      40,
+      119,
+      6
+    ],
+    "ok": true
+  }
+}

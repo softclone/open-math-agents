@@ -1,0 +1,104 @@
+[
+ {
+  "n": 3,
+  "comps": 1,
+  "checked": 3,
+  "not_BC": 2,
+  "removed_hist": {
+   "1": 1
+  }
+ },
+ {
+  "n": 4,
+  "comps": 2,
+  "checked": 8,
+  "not_BC": 4,
+  "removed_hist": {
+   "2": 2
+  }
+ },
+ {
+  "n": 5,
+  "comps": 3,
+  "checked": 15,
+  "not_BC": 6,
+  "removed_hist": {
+   "3": 3
+  }
+ },
+ {
+  "n": 6,
+  "comps": 5,
+  "checked": 30,
+  "not_BC": 12,
+  "removed_hist": {
+   "4": 4,
+   "2": 1
+  }
+ },
+ {
+  "n": 7,
+  "comps": 8,
+  "checked": 56,
+  "not_BC": 22,
+  "removed_hist": {
+   "5": 5,
+   "3": 3
+  }
+ },
+ {
+  "n": 8,
+  "comps": 12,
+  "checked": 96,
+  "not_BC": 36,
+  "removed_hist": {
+   "6": 6,
+   "4": 6
+  }
+ },
+ {
+  "n": 9,
+  "comps": 18,
+  "checked": 162,
+  "not_BC": 60,
+  "removed_hist": {
+   "7": 7,
+   "5": 10,
+   "3": 1
+  }
+ },
+ {
+  "n": 10,
+  "comps": 27,
+  "checked": 270,
+  "not_BC": 100,
+  "removed_hist": {
+   "8": 8,
+   "6": 15,
+   "4": 4
+  }
+ },
+ {
+  "n": 11,
+  "comps": 40,
+  "checked": 440,
+  "not_BC": 162,
+  "removed_hist": {
+   "9": 9,
+   "7": 21,
+   "5": 10
+  }
+ },
+ {
+  "n": 12,
+  "comps": 59,
+  "checked": 708,
+  "not_BC": 260,
+  "removed_hist": {
+   "10": 10,
+   "8": 28,
+   "6": 20,
+   "4": 1
+  }
+ }
+]

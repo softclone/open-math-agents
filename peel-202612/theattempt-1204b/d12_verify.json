@@ -1,0 +1,27 @@
+{
+ "s1": 59,
+ "s2": 59,
+ "equal": true,
+ "equal_blockmodels": true,
+ "tail_subset": 40,
+ "one_good": 59,
+ "zero": 0,
+ "multi": 0,
+ "good_tight": 58,
+ "good_chain": 1,
+ "roles": {
+  "free": 15,
+  "B1": 10,
+  "q": 22,
+  "p": 12
+ },
+ "parent_rel": [
+  49,
+  55
+ ],
+ "parent_idx": [
+  43996548,
+  46749426
+ ],
+ "outside_slice5": 0
+}

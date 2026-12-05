@@ -1,0 +1,7 @@
+A. Lemma X (formula face): pairs=10747  violations=0  total<=17
+   pairs per size: {2: 1, 3: 2, 4: 5, 5: 10, 6: 18, 7: 32, 8: 55, 9: 92, 10: 152, 11: 248, 12: 400, 13: 640, 14: 1017, 15: 1606, 16: 2523, 17: 3946}
+B. formula vs shop DP: sampled pairs=50  mismatches=0
+C. B3 rigidity (A+C=2B, A>=B>=C): checks=22122  violations=0
+D. position lemma: checks=216225  violations=0
+E. average identity sum_y Pr[x<y] = r(1-E[rank]/(q+1)): checks=5363  violations=0
+WROTE gapx_verify.json

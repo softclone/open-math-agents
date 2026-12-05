@@ -1,0 +1,15 @@
+{
+ "mid_children": 150,
+ "bomb_children": 8,
+ "mid_equality_mismatches": 0,
+ "mid_ref_us": 144659.33,
+ "mid_bb_us": 34.76,
+ "mid_c2_us": 14.61,
+ "mid_bb_speedup": 4161.501,
+ "mid_c2_speedup": 9899.585,
+ "bomb_bb_calls": 8,
+ "bomb_bb_us": 34.05,
+ "bomb_bb_total_s": 0.0003,
+ "bomb_ref_leaves_median": 3628800,
+ "timestamp": "2026-12-04T15:21:09"
+}

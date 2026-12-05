@@ -1,0 +1,144 @@
+[
+ {
+  "n": 4,
+  "Q": 2,
+  "one_good": 2,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 1,
+  "good_chain": 1,
+  "bad_deletions": 1,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 2
+  },
+  "max_fiber": 1
+ },
+ {
+  "n": 5,
+  "Q": 3,
+  "one_good": 3,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 2,
+  "good_chain": 1,
+  "bad_deletions": 1,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 3
+  },
+  "max_fiber": 1
+ },
+ {
+  "n": 6,
+  "Q": 5,
+  "one_good": 5,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 4,
+  "good_chain": 1,
+  "bad_deletions": 2,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 3,
+   "2": 1
+  },
+  "max_fiber": 2
+ },
+ {
+  "n": 7,
+  "Q": 8,
+  "one_good": 8,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 7,
+  "good_chain": 1,
+  "bad_deletions": 3,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 4,
+   "2": 2
+  },
+  "max_fiber": 2
+ },
+ {
+  "n": 8,
+  "Q": 12,
+  "one_good": 12,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 11,
+  "good_chain": 1,
+  "bad_deletions": 4,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 6,
+   "2": 3
+  },
+  "max_fiber": 2
+ },
+ {
+  "n": 9,
+  "Q": 18,
+  "one_good": 18,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 17,
+  "good_chain": 1,
+  "bad_deletions": 6,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 8,
+   "2": 5
+  },
+  "max_fiber": 2
+ },
+ {
+  "n": 10,
+  "Q": 27,
+  "one_good": 27,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 26,
+  "good_chain": 1,
+  "bad_deletions": 9,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 11,
+   "2": 8
+  },
+  "max_fiber": 2
+ },
+ {
+  "n": 11,
+  "Q": 40,
+  "one_good": 40,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 39,
+  "good_chain": 1,
+  "bad_deletions": 13,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 16,
+   "2": 12
+  },
+  "max_fiber": 2
+ },
+ {
+  "n": 12,
+  "Q": 59,
+  "one_good": 59,
+  "multi_good": 0,
+  "zero_good": 0,
+  "good_tight": 58,
+  "good_chain": 1,
+  "bad_deletions": 19,
+  "census_parent_good": 0,
+  "fiber_hist": {
+   "1": 23,
+   "2": 18
+  },
+  "max_fiber": 2
+ }
+]

@@ -1,0 +1,3 @@
+[R1 lists] 58 posets; adj pairs 142 nonfair 0 ; run-shape bad 0 ; cross bad 0 ; reconstructed 58 ; assembly bad 0
+[R1f] census n<=7: 2450 posets; F1-total 26 = interior-free 26 ; mismatch 0
+[done] deskK_route1.json in 0.4 s

@@ -1,0 +1,19 @@
+{
+ "n9_children": 110000,
+ "n9_c_mismatches": 0,
+ "n9_ref_us": 25.484,
+ "n9_c_us": 1.761,
+ "n9_pyopt_us": 15.66,
+ "n9_c_speedup_vs_ref": 14.47,
+ "n9_c_speedup_vs_pyopt": 8.89,
+ "n12_mid_children": 100,
+ "n12_mid_c_mismatches": 0,
+ "n12_mid_ref_us": 5200.43,
+ "n12_mid_c_us": 4.902,
+ "n12_mid_pyopt_us": 169.195,
+ "n12_mid_c_speedup_vs_ref": 1060.88,
+ "n12_mid_c_speedup_vs_pyopt": 34.52,
+ "n12_bomb_children": 0,
+ "n12_bomb_c_us": null,
+ "timestamp": "2026-12-04T15:42:49"
+}

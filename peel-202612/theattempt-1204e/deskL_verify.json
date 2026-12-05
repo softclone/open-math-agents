@@ -1,0 +1,729 @@
+{
+ "V1": {
+  "checked": 985,
+  "bad": 0,
+  "witness": []
+ },
+ "V2": {
+  "checked": 5925,
+  "bad": 0,
+  "witness": []
+ },
+ "V3_8": {
+  "checked": 6620,
+  "bad": 0,
+  "witness": []
+ },
+ "V4": [
+  {
+   "n": 3,
+   "P": [
+    0,
+    1,
+    0
+   ],
+   "a": 2,
+   "b": 1,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    0
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    0
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": true,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 0
+  },
+  {
+   "n": 4,
+   "P": [
+    0,
+    9,
+    1,
+    1
+   ],
+   "a": 2,
+   "b": 1,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    3
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    3
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": true,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 5,
+   "P": [
+    8,
+    9,
+    9,
+    0,
+    11
+   ],
+   "a": 2,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": true,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 6,
+   "P": [
+    8,
+    41,
+    41,
+    0,
+    43,
+    0
+   ],
+   "a": 2,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 6,
+   "P": [
+    40,
+    41,
+    41,
+    0,
+    43,
+    8
+   ],
+   "a": 2,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": true,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 7,
+   "P": [
+    8,
+    105,
+    105,
+    0,
+    107,
+    0,
+    41
+   ],
+   "a": 2,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 7,
+   "P": [
+    0,
+    1,
+    1,
+    71,
+    71,
+    79,
+    3
+   ],
+   "a": 4,
+   "b": 5,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    3
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    3
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 3
+  },
+  {
+   "n": 7,
+   "P": [
+    8,
+    45,
+    41,
+    0,
+    47,
+    9,
+    45
+   ],
+   "a": 6,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": true,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 8,
+   "P": [
+    136,
+    233,
+    233,
+    128,
+    235,
+    128,
+    169,
+    0
+   ],
+   "a": 2,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 8,
+   "P": [
+    8,
+    233,
+    233,
+    0,
+    235,
+    0,
+    41,
+    105
+   ],
+   "a": 2,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 8,
+   "P": [
+    8,
+    109,
+    41,
+    0,
+    111,
+    9,
+    9,
+    109
+   ],
+   "a": 7,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 8,
+   "P": [
+    8,
+    173,
+    41,
+    0,
+    175,
+    9,
+    173,
+    45
+   ],
+   "a": 6,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": true,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 9,
+   "P": [
+    0,
+    49,
+    49,
+    375,
+    1,
+    0,
+    311,
+    311,
+    51
+   ],
+   "a": 7,
+   "b": 3,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    6
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    6
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 5
+  },
+  {
+   "n": 9,
+   "P": [
+    8,
+    109,
+    41,
+    0,
+    239,
+    9,
+    45,
+    111,
+    111
+   ],
+   "a": 8,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    7
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    7
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": true,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 6
+  },
+  {
+   "n": 9,
+   "P": [
+    8,
+    237,
+    41,
+    0,
+    239,
+    9,
+    41,
+    45,
+    237
+   ],
+   "a": 8,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 9,
+   "P": [
+    8,
+    237,
+    233,
+    0,
+    239,
+    9,
+    9,
+    41,
+    237
+   ],
+   "a": 8,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 9,
+   "P": [
+    8,
+    489,
+    489,
+    0,
+    491,
+    0,
+    297,
+    361,
+    41
+   ],
+   "a": 2,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  },
+  {
+   "n": 9,
+   "P": [
+    264,
+    429,
+    425,
+    0,
+    431,
+    393,
+    429,
+    8,
+    8
+   ],
+   "a": 6,
+   "b": 4,
+   "pab": "2/3",
+   "A": [],
+   "B": [
+    1
+   ],
+   "Ib_eq_R": true,
+   "U": [
+    1
+   ],
+   "U_size": 1,
+   "U_is_top": true,
+   "R_ifree": true,
+   "R_is_chain": false,
+   "good_del": 1,
+   "Qa_good": true,
+   "Qb_good": false,
+   "R_top_mask": 1
+  }
+ ],
+ "V5_6": {
+  "triples": 119109,
+  "ifree": 24,
+  "fails": {},
+  "witness": []
+ },
+ "V3_9": {
+  "checked": 81174,
+  "bad": 0,
+  "witness": []
+ },
+ "V6": {
+  "A_nonempty_pab_ge_2_3": [
+   [
+    6,
+    [
+     0,
+     0,
+     0,
+     1,
+     0,
+     22
+    ],
+    "2/3",
+    6
+   ],
+   [
+    6,
+    [
+     0,
+     37,
+     1,
+     0,
+     8,
+     0
+    ],
+    "2/3",
+    2
+   ],
+   [
+    6,
+    [
+     0,
+     37,
+     33,
+     0,
+     8,
+     0
+    ],
+    "2/3",
+    4
+   ]
+  ],
+  "U_ge_2_one_interior": [
+   [
+    4,
+    [
+     0,
+     5,
+     1,
+     0
+    ],
+    "3/4",
+    1,
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    5,
+    [
+     0,
+     21,
+     1,
+     16,
+     0
+    ],
+    "2/3",
+    1,
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    5,
+    [
+     16,
+     21,
+     17,
+     16,
+     0
+    ],
+    "3/4",
+    1,
+    [
+     0,
+     2
+    ]
+   ]
+  ],
+  "U_eq_1_few_interior": [
+   [
+    4,
+    [
+     0,
+     1,
+     0,
+     4
+    ],
+    "1/2",
+    2,
+    [
+     2
+    ]
+   ],
+   [
+    4,
+    [
+     0,
+     9,
+     1,
+     0
+    ],
+    "3/5",
+    2,
+    [
+     3
+    ]
+   ],
+   [
+    4,
+    [
+     0,
+     9,
+     1,
+     1
+    ],
+    "2/3",
+    0,
+    [
+     3
+    ]
+   ]
+  ]
+ }
+}

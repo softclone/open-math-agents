@@ -1,0 +1,36 @@
+[
+ {
+  "n": 10,
+  "records": 27,
+  "checked": 270,
+  "removable_hist": {
+   "4": 4,
+   "6": 15,
+   "8": 8
+  },
+  "violations": 0
+ },
+ {
+  "n": 11,
+  "records": 40,
+  "checked": 440,
+  "removable_hist": {
+   "5": 10,
+   "7": 21,
+   "9": 9
+  },
+  "violations": 0
+ },
+ {
+  "n": 12,
+  "records": 59,
+  "checked": 708,
+  "removable_hist": {
+   "4": 1,
+   "6": 20,
+   "8": 28,
+   "10": 10
+  },
+  "violations": 0
+ }
+]

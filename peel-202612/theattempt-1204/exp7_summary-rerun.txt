@@ -1,0 +1,22 @@
+[n=9] all-extreme classes: 19
+   width histogram: {2: 18, 1: 1}
+   (width, e, tight, #boundary) rows: [(1, 1, False, 0), (2, 3, True, 2), (2, 9, True, 4), (2, 27, True, 6)]
+
+ n | classes | tight(=block) | chain | all-extreme | non-tight w/ interior
+ 7 |    2045 |             8 |     1 |           9 |       2036
+ 8 |   16999 |            12 |     1 |          13 |      16986
+ 9 |  183231 |            18 |     1 |          19 |     183212
+   c(n)-1 for n=7,8,9 = 8 12 18
+[L5' n=5] 3-antichains with all three pairs extreme: 120  with dominant order: 120  without: 0
+[L5' n=6] 3-antichains with all three pairs extreme: 10800  with dominant order: 10800  without: 0
+
+[ledger] n | c(n) | t(n)=c(n)-1 | n!*t(n) | measured tight(n)
+   3 |    2 |          1 |             6 |             6
+   4 |    3 |          2 |            48 |            48
+   5 |    4 |          3 |           360 |           360
+   6 |    6 |          5 |          3600 |          3600
+   7 |    9 |          8 |         40320 |         40320
+   8 |   13 |         12 |        483840 |        483840
+   9 |   19 |         18 |       6531840 |       6531840
+  10 |   28 |         27 |      97977600 |      97977600
+  11 |   41 |         40 |    1596672000 |    1596672000

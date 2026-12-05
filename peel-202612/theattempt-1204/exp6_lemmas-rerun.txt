@@ -1,0 +1,9 @@
+[L2/L3 n=5] 3-antichains checked=3550 support<6: 0  strict-inequality failures: 0
+[L2/L3 n=6] 3-antichains checked=256380 support<6: n/a  strict-inequality failures: 0
+[L2 n=6] order-embeddings P+tau acyclic: checked=1538280 not-acyclic=0
+[L1 n=5] 2-cycles seen=6840 p!=1/2: 0;  3-cycles seen=1320 p not interior: 0
+[L4 n=6] classes=318  |Aut|>1: 216  of which with an interior pair: 216   violations: 0   tight with |Aut|>1: 0
+[L4 n=7] classes=2045  |Aut|>1: 1315  of which with an interior pair: 1315   violations: 0   tight with |Aut|>1: 0
+[L4 n=8] classes=16999  |Aut|>1: 10142  of which with an interior pair: 10142   violations: 0   tight with |Aut|>1: 0
+[L5 n=5] 3-antichains in all-extreme posets=0 without dominant order: 0
+[L5 n=6] 3-antichains in all-extreme posets=0 without dominant order: 0

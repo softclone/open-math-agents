@@ -1,0 +1,8 @@
+[M1] 58 posets; nonBC 0 width>2 0 aut>1 0
+[M2] scanned 14317 subposets; 9375 interior-free; nonBC 0
+[M3] SP 58 / 58; parallel steps 1 bad 0 ; series steps 56 bad 0
+[M4] loading full census n<=9 ...
+[M4] |Max|=2 posets: 68120 ; slot violations 0 ; eq-half viol 0 ; ifree |Max|=2: 18 ideal viol 0
+[M5] |Max|=2 cases: 18
+[M6] n=12 BC forms: 59 non-ifree 0 good-peel histogram {'1': 59}
+[done] deskK_minimal.json written in 24.2 s

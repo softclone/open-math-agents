@@ -1,0 +1,72 @@
+[
+ {
+  "n": 2,
+  "extensions": 3,
+  "tight": 1,
+  "explained": 1,
+  "bad": []
+ },
+ {
+  "n": 3,
+  "extensions": 10,
+  "tight": 2,
+  "explained": 2,
+  "bad": []
+ },
+ {
+  "n": 4,
+  "extensions": 19,
+  "tight": 3,
+  "explained": 3,
+  "bad": []
+ },
+ {
+  "n": 5,
+  "extensions": 30,
+  "tight": 5,
+  "explained": 5,
+  "bad": []
+ },
+ {
+  "n": 6,
+  "extensions": 54,
+  "tight": 8,
+  "explained": 8,
+  "bad": []
+ },
+ {
+  "n": 7,
+  "extensions": 94,
+  "tight": 12,
+  "explained": 12,
+  "bad": []
+ },
+ {
+  "n": 8,
+  "extensions": 153,
+  "tight": 18,
+  "explained": 18,
+  "bad": []
+ },
+ {
+  "n": 9,
+  "extensions": 250,
+  "tight": 27,
+  "explained": 27,
+  "bad": []
+ },
+ {
+  "n": 10,
+  "extensions": 408,
+  "tight": 40,
+  "explained": 40,
+  "bad": []
+ },
+ {
+  "n": 11,
+  "extensions": 654,
+  "tight": 59,
+  "explained": 59,
+  "bad": []
+ }
+]
