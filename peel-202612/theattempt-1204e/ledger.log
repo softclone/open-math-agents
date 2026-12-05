@@ -1,0 +1,9 @@
+census: {1: 1, 2: 2, 3: 5, 4: 16, 5: 63, 6: 318, 7: 2045, 8: 16999}
+[L1] ledger identity P(a last)=1-p(a,b): 14484 orientations, 0 bad; lambda_a+lambda_b=1 violations 0
+[L2] 18 cells: lambda_a={'1/3': 18}  lambda_b={'2/3': 18}  Q-a good 18, Q-b good 0
+[L3] general law p(a,b)=E[A]/(E[A]+1) and e(Q)=sum(A+1): 5972 family cases, 0 bad
+[L5] R block chain & |U|>=2: 152 cases, 0 interior-free
+[L6] U2 regime (R block chain) interior-pair kinds: {"('aJ',)": 41, "('R', 'aJ')": 33, "('R',)": 5}
+[L4] created ordered pairs 29127; with lambda<=1/3: 11684 pairs over 5272 posets; min #interior pairs of Q among them 1; from interior-free Q: 0
+[L7] refuted: p(a,x)=(E[A]-1)/(E[A]+1) on U∩Max(R): 8451/10844; alpha-lemma: 22507/22507; smallest alpha witness (3, [0, 1, 0], 1, 2, 0, '2/3', '1/3')
+wrote C:\Users\user\shop4\data\theattempt-1204e\deskL_ledger.json (17.0s)

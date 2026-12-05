@@ -35,7 +35,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import deskL_lib as D
+import deskL_fam as D
 import deskK_lib as K
 
 OUT = HERE
@@ -248,17 +248,65 @@ def L6(census):
     print(f"[L6] U2 regime (R block chain) interior-pair kinds: {R['L6']}")
 
 
+# ---------------------------------------------------------------- L7 refutations
+def L7(census):
+    """Two plausible strengthenings of the E[A] law, both FALSE; recorded so they
+    are not re-attempted."""
+    # (a) p(a,x) = (E[A]-1)/(E[A]+1) for x in U cap Max(R)
+    chk = bad = 0
+    for m in range(2, 7):
+        for Rm in census[m]:
+            MR = set(K.maximal(Rm, m))
+            for I in D.ideals_of(Rm, m):
+                if len(I) == m:
+                    continue
+                Q, mm = D.build_Q(Rm, I)
+                if not D.family_ok(Q, mm):
+                    continue
+                cnt, EA, tot = D.A_stat(Rm, I)
+                pQ = K.prob_matrix(Q, mm + 2)[1]
+                Iset = set(I)
+                for x in range(m):
+                    if x in MR and x not in Iset:
+                        chk += 1
+                        if pQ[mm][x] != (EA - 1) / (EA + 1):
+                            bad += 1
+    # (b) alpha in I_a\I_b  =>  p(alpha,b) = p(a,b)
+    chk2 = bad2 = 0
+    small = None
+    for n in range(3, 9):
+        for Q in census[n]:
+            mx = K.maximal(Q, n)
+            if len(mx) != 2:
+                continue
+            pQ = K.prob_matrix(Q, n)[1]
+            for (a, b) in (tuple(mx), tuple(reversed(mx))):
+                Ia = {i for i in range(n) if (Q[a] >> i) & 1}
+                Ib = {i for i in range(n) if (Q[b] >> i) & 1}
+                for al in sorted(Ia - Ib):
+                    chk2 += 1
+                    if pQ[al][b] != pQ[a][b]:
+                        bad2 += 1
+                        if small is None:
+                            small = (n, list(Q), a, b, al, str(pQ[al][b]), str(pQ[a][b]))
+    R["L7"] = dict(pax_checked=chk, pax_counterexamples=bad,
+                   alpha_checked=chk2, alpha_counterexamples=bad2,
+                   alpha_smallest=small)
+    print(f"[L7] refuted: p(a,x)=(E[A]-1)/(E[A]+1) on U∩Max(R): {bad}/{chk};"
+          f" alpha-lemma: {bad2}/{chk2}; smallest alpha witness {small}")
+
+
 def main():
     t0 = time.time()
-    census = K.census_levels(7)
+    census = K.census_levels(8)
     print("census:", {k: len(v) for k, v in census.items()}, flush=True)
     L1(census)
     L2()
     L3(census)
     L5(census)
     L6(census)
-    census8 = K.census_levels(8)
-    L4(census8)
+    L4(census)
+    L7(census)
     R["meta"] = dict(seconds=round(time.time() - t0, 1))
     p = OUT / "deskL_ledger.json"
     json.dump(R, open(p, "w"), indent=1, default=str)

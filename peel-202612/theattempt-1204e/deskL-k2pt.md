@@ -63,6 +63,28 @@ census of prior desks (≈1.1e9 posets, zero interior-free non-block-chains) is 
 not re-run. K-2PT-U2 is the exact place where the width≥3, N-containing regime of
 K-MIN enters this slice — see §9.
 
+**Second pass (§13, added after the first version of this paper).** A later session
+found that the maximal-element bookkeeping of the slice is exact and trivial, and it
+changes the shape of the residual:
+
+* **L-LEDGER (§13.1):** for *any* poset with `|Max(Q)| = 2 = {a,b}`,
+  `P(a last) = 1 − p(a,b)` and `P(b last) = p(a,b)` **exactly**. So `λ_a + λ_b = 1`,
+  and for interior-free `Q` (`a ≺ b`) the ledger reads `λ_a ≤ 1/3 ≤ λ_b`. This
+  identifies deskK's empirical creation parameter `λ = 2/3` as nothing but
+  `λ_b = p(a,b)`, and `z* = a` as the unique maximal element with `λ ≤ 1/3`.
+* **K-CREATE-LOW (§13.2)** — a *single* named residual: no pair is created by
+  deleting a maximal element `z` with `P(z last) ≤ 1/3`. By L-LEDGER this implies
+  the brief's K-2PT (`Q−a` interior-free) **with no structural hypothesis at all**,
+  so it also covers the `A = I_a∖I_b ≠ ∅` regime that forced §8's `K-2PT-A`
+  (Theorem L-RED2). It is one interior pair wide: **11,684** low-`λ` created pairs
+  over **5,272** census posets at `n ≤ 8`, every one of them in a `Q` that already
+  has an interior pair.
+* **L-U2-BC (§13.3):** `K-2PT-U2` is **proved** whenever `R` is a block chain, by
+  deskJ's J3 extension grammar (E1 impossible, E2 forces `|U| = 1`). Since in a
+  minimal counterexample `R` interior-free would force `R` a block chain, the U2 wall
+  is exactly the creation event at `a`.
+
+
 ---
 
 ## 1. Setup, notation, standing facts
@@ -505,3 +527,168 @@ python deskL_faces3.py           # F9-F12 mechanism + series sub-case
 and GAP-PEEL with it. What changed is that the |Max|=2 slice no longer hides an
 unexamined heredity claim — it has an exact linear-extension bookkeeping, one closed
 branch, two named walls, and exhaustive n≤9 verification of everything stated.
+
+---
+
+## 13. Second pass — the creation ledger, and K-2PT as a single creation wall
+
+Rig: `deskL_ledger.py` → `deskL_ledger.json`; helpers `deskL_fam.py` (family
+constructor + exact `A`-statistics). All numbers below are printed by that rig.
+
+### 13.1 Theorem L-LEDGER — the two-maximal ledger is exact
+
+> **Theorem L-LEDGER.** *Let `Q` be any poset with exactly two maximal elements,
+> `Max(Q) = {a,b}`, and put `λ_z := P(z is last in a uniform linear extension of Q)`
+> and `e(P) := #LE(P)`. Then*
+>
+> **(L-LEDGER.1)**  `λ_a = e(Q−a)/e(Q) = 1 − p(a,b)`,  `λ_b = e(Q−b)/e(Q) = p(a,b)`,
+>
+> *and hence* `λ_a + λ_b = 1`.
+
+*Proof.* `a` is maximal, so deleting it is a bijection between the linear extensions
+of `Q` ending in `a` and the linear extensions of `Q−a`; hence `λ_a = e(Q−a)/e(Q)`.
+Because `|Max(Q)| = 2`, every linear extension of `Q` ends in `a` or in `b`. Moreover
+“`b` before `a`” holds **iff** `a` is last: if `b` precedes `a`, anything after `a`
+would have to be incomparable to the maximal element `a`, hence equal to `b`, which is
+already before `a`; so nothing is after `a`. Therefore
+`1 − p(a,b) = P(b before a) = P(a last) = λ_a`, and the `b`-statement is the same with
+the roles exchanged. ∎
+
+**Corollary L-LEDGER.2 (the slice's ledger).** *If `Q` is interior-free with
+`|Max(Q)| = 2` and `a` the ≺-least maximal, then*
+`λ_a = 1 − p(a,b) ≤ 1/3` *and* `λ_b = p(a,b) ≥ 2/3`, *with* `λ_a = 1/3`, `λ_b = 2/3`
+*on every block-chain cell.*
+
+**What this settles.** deskK's *empirical* creation face (§6 there, face R2b —
+“created pairs always have `λ = 2/3`, and `z` is never `z*`”) is not an accident of
+the block-chain world and needs no separate mechanism: the parameter of the bad
+deletion is `λ_b = p(a,b)`, which is `2/3` exactly on the cells, while the canonical
+peel `z* = a` is by L-LEDGER.2 the **unique maximal element with `λ ≤ 1/3`**. The
+empirical statement “creation happens only at the bad deletion” is therefore the
+statement that creation needs `λ > 1/3` — which is exactly K-CREATE-LOW below.
+
+**Verified (GP841).**
+- **L1:** all `|Max(Q)| = 2` posets at `n ≤ 8`, both orientations — **14,484**
+  orientations; (L-LEDGER.1) violations **0**; `λ_a + λ_b = 1` violations **0**.
+- **L2:** the 18 interior-free cells — `λ_a = 1/3` on **18/18**, `λ_b = 2/3` on
+  **18/18**; `Q−a` good **18/18**, `Q−b` good **0/18**.
+
+### 13.2 K-CREATE-LOW — one residual instead of two
+
+> **K-CREATE-LOW (named).** *Let `Q` be interior-free, `z` a maximal element, and
+> `(x,y)` a pair that is interior in `Q−z` and extreme in `Q` (a “created” pair). Then
+> `P(z last) = e(Q−z)/e(Q) > 1/3`.*
+
+> **Theorem L-RED2.** *K-CREATE-LOW ⇒ K-2PT in the form of the brief: every
+> interior-free `Q` with `|Max(Q)| = 2`, `a` the ≺-least maximal, has `Q−a`
+> interior-free (a chain is the degenerate case).*
+
+*Proof.* Suppose `Q−a` has an interior pair `(x,y)`, i.e. `1/3 < p_{Q−a}(x,y) < 2/3`.
+`Q` itself is interior-free, so `p_Q(x,y) ≤ 1/3` or `p_Q(x,y) ≥ 2/3`: the pair is
+created by deleting the maximal element `a`. By L-LEDGER.2, `P(a last) = 1 − p(a,b) ≤
+1/3`, contradicting K-CREATE-LOW. Hence `Q−a` is interior-free. ∎
+
+**Why this is a sharper reduction than L-RED.** L-RED (`K-2PT-A ∧ K-2PT-U2 ⇒ K-2PT`)
+routes through `A = I_a∖I_b = ∅`; L-RED2 never mentions `A`, `B`, `U` or `I_b`, and it
+covers the `A ≠ ∅` regime as well — which is the regime §8's `K-2PT-A` exists to
+exclude. Together with §13.3 it also recovers `K-2PT-U2`: under `A = ∅`, `Q−a` being
+interior-free gives `R` interior-free; in the minimal-counterexample framework `R` is
+then a block chain, and J3 (`L-U2-BC`) forces `|U| = 1`. The price is that
+K-CREATE-LOW is a statement about *all* interior-free posets, not only the
+`|Max| = 2` slice — which is the honest shape of the obstruction: creation of an
+interior pair by a maximal deletion is a property of `Q−z`, and the slice can only see
+the `|Max| = 2` instance of it.
+
+**Sharpness of K-CREATE-LOW (L4).** On the full census `n ≤ 8`: **29,127** created
+ordered pairs in total, of which **11,684** (over **5,272** distinct posets `Q`) have
+`λ ≤ 1/3`. **Every one of those `Q` already has an interior pair**: the minimum number
+of interior pairs of `Q` over the 5,272 witnesses is **1**, and the number of witnesses
+with `Q` interior-free is **0**. So K-CREATE-LOW cannot be relaxed to “at most one
+interior pair”: a single interior pair in `Q` already admits low-`λ` creation. (The
+`λ`-histogram of the 29,127 created pairs, top values: `1/4` 843, `1/2` 482, `1/3`
+389, `2/7` 350, `3/8` 339, `2/5` 296, `2/3` 279 … — the value `2/3` is just one entry
+among many, which is why the interior-free hypothesis, not the value of `λ`, is what
+matters.)
+
+### 13.3 L-U2-BC — K-2PT-U2 is proved when `R` is a block chain
+
+> **Lemma L-U2-BC.** *Assume `A = ∅` (so `I_b = R`, `Q = R⊕B1 + a` above `I_a`),
+> that `R` is a block chain, and `|U| ≥ 2`. Then `Q` has an interior pair.*
+
+*Proof.* `P := Q−a = R⊕B1` is a block chain and `a` is maximal in `Q` with down-set
+`I_a`, a **proper** ideal of `P` (proper because `I_a ⊆ R ⊊ P`). Apply deskJ **J3**
+(proved there; re-verified on every block chain of size ≤ 8 and every ideal): an
+interior-free one-point maximal extension of a block chain is exactly E1 (`I_a = P`,
+impossible here) or E2 (`P = I_a ⊕ B1 ⊕ B1`, i.e. `R = I_a ⊕ B1`, so `U` is a single
+point). `|U| ≥ 2` excludes E2, so `Q` is not interior-free. ∎
+
+**Corollary L-U2-BC.2.** *In a minimal counterexample to GAP-PEEL (all smaller
+interior-free posets are block chains), K-2PT-U2 holds; hence a failure of K-2PT-U2
+can only occur when `R` is not interior-free, i.e. exactly when the deletion of `a`
+creates an interior pair.* So in the minimal-counterexample framework the U2 wall
+*is* the creation wall of §13.2.
+
+**Verified (GP841).** **L5:** all `(R, I)` with `R` a block chain, `|R| ≤ 7`, `I`
+proper, `|U| ≥ 2` — **152** cases, **0** interior-free (`|U| = 2: 38`, `= 3: 32`,
+`= 4: 29`, `= 5: 26`, `= 6: 18`, `= 7: 9`). **L6** (same regime, `|R| ≤ 6`, **79**
+cases): the interior pair is an `(a,y)` pair in **41** cases, an `R`-pair and an
+`(a,y)` pair in **33**, an `R`-pair only in **5** — J3's “Case B” (the ideal cuts a
+`B3` block) is visible as the `(a,y)` pairs, exactly as deskJ's Case B analysis
+predicts.
+
+### 13.4 The general `p(a,b)` law, re-derived from the ledger (L3)
+
+With `A = ∅`, `Q−a = R⊕B1`, so `e(Q−a) = e(R)` and L-LEDGER.1 gives
+`p(a,b) = 1 − e(R)/e(Q)`. Independently, `e(Q) = Σ_τ (A(τ)+1)` with
+`A(τ) = m − k_{I_a}(τ)` the number of valid insertion gaps for `a` (§9), so
+
+  **(13.4.1)**  `p(a,b) = 1 − 1/(1 + E[A]) = E[A]/(E[A]+1)`,
+
+which is the exact law of §9 (and reduces to `(1+q)/(2+q)` when `|U| = 1`, §7).
+**Verified:** **L3** — every family member with `|R| ≤ 6` (**5,972** cases):
+`e(Q) = Σ_τ(A(τ)+1)` and (13.4.1) both hold, **0** bad.
+
+**A warning from GP841.** Two plausible strengthenings of (13.4.1) were tested and
+are **false**, and are recorded so they are not re-attempted:
+- *“`p(a,x) = (E[A]−1)/(E[A]+1)` for `x ∈ U ∩ Max(R)`”* — **8,451** counterexamples in
+  10,844 checks. Reason: a maximal element of `R` is not last in every linear
+  extension of `R` (only `pos_τ(x)` enters L-ONE, not `m−1`).
+- *“`α ∈ I_a∖I_b ⇒ p(α,b) = p(a,b)`”* — **22,507** counterexamples in **22,507**
+  α-instances (over 9,210 `(Q, labelling)` pairs with `A ≠ ∅`): the identity fails
+  *everywhere*, it is not a coincidence at all. Smallest witness
+  `B3 = (0,1,0)` with `a = q`: there `I_a∖I_b = {p}`, `p(p,b) = 2/3` while
+  `p(a,b) = 1/3`. The cyclic-sum and monotonicity bounds at such an `α` both point the
+  same way (`p(α,b) ≥ p(a,b)`), so they cannot give an equality.
+
+### 13.5 Receipts added by the second pass
+
+| face | statement | count | result | rig |
+|---|---|---|---|---|
+| L1 | `P(a last) = 1−p(a,b)`, `P(b last) = p(a,b)`, `λ_a+λ_b=1` | 14,484 orientations, n≤8 | 0 bad | `deskL_ledger.L1` |
+| L2 | cells: `λ_a = 1/3`, `λ_b = 2/3`, `Q−a` good, `Q−b` bad | 18 | 18/18 | `deskL_ledger.L2` |
+| L3 | `e(Q)=Σ(A+1)` and `p(a,b)=E[A]/(E[A]+1)`, `A=∅` | 5,972 family cases, `\|R\|≤6` | 0 bad | `deskL_ledger.L3` |
+| L4 | created pairs; `λ`-histogram; low-`λ` sharpness | 29,127 created / 11,684 low-`λ` / 5,272 posets | min `#int = 1`, 0 from interior-free `Q` | `deskL_ledger.L4` |
+| L5 | `R` block chain, `\|U\|≥2` ⇒ interior pair | 152 | 0 interior-free | `deskL_ledger.L5` |
+| L6 | interior-pair kinds in the U2 block-chain regime | 79 | 41 `aJ` / 33 `R+aJ` / 5 `R` | `deskL_ledger.L6` |
+| L7 | refutations of two candidate strengthenings | 10,844 + 22,507 | 8,451 + 22,507 counterexamples | `deskL_ledger.L7` |
+
+**Reproduce:** `cd data/theattempt-1204e && python deskL_ledger.py`
+(≈12 s, light Python, `n ≤ 8` census, writes `deskL_ledger.json`).
+
+### 13.6 Bottom line of the second pass
+
+`K-2PT ⟸ K-CREATE-LOW`: one statement, no structural hypothesis, covering the
+`A ≠ ∅` regime that `K-2PT-A` was there to exclude, and recovering `K-2PT-U2` through
+§13.3 once `R` is known to be a block chain. `K-2PT-U2` itself is *proved* outright
+when `R` is a block chain (§13.3). The ledger (L-LEDGER) is exact for every two-maximal
+poset and explains both deskK's `λ = 2/3` creation face and why the canonical peel
+`z*` is the unique maximal element with `λ ≤ 1/3`. What remains open is exactly:
+
+> **K-CREATE-LOW.** *A maximal deletion with `P(z last) ≤ 1/3` cannot create an
+> interior pair out of an interior-free poset.*
+
+Verified for every interior-free poset at `n ≤ 12` (all block chains there: the only
+creating deletion is the `q`-deletion of a top `B3`, with `λ = 2/3 > 1/3`, face L2) and
+one-interior-pair-sharp at `n ≤ 8` (L4: as soon as `Q` carries a single interior pair,
+low-`λ` creation occurs, **11,684** witnesses).
+

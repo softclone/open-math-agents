@@ -1,0 +1,68 @@
+deskM / theattempt-1204f  --  FINAL RECEIPT (GP841)
+=====================================================
+date: 2026-12-04 (evening, shop door)
+paper: deskM-bricks.md (727 lines)
+checker: deskM_check.py  ->  ALL RECEIPT CHECKS PASS (77 assertions)
+
+WHAT CLOSED
+-----------
+M-D     insertion ledger, A=empty branch:  e(Q)=D+2e, p(a,b)=(D+e)/(D+2e),
+        lambda_a=e/(D+2e);  p(a,b)>=2/3  <=>  D>=e  <=>  lambda_a<=1/3
+        [31,432 checks n<=9 faces + 28,073 (n=9) + 345,373 (n=10) scans, 0 bad]
+M-SUM   sum rule:  sum_{y in U} p(a,y) = M2/(D+2e),  M2 = sum_tau C(rho+1,2)
+        [461 brute-force + 31,441 DP checks at n<=10, 0 bad]
+        corollaries:  no all-high (a,y) [0 of 31,432];  |U|=2 window
+        f0 <= f2 <= 4f0+3f1
+M-TWIN  twins (equal strict down-set AND up-set) force p=1/2
+        [18,901 twin pairs n<=8, 0 bad; 13,116 inside U, 0 bad]
+M-X     K-2PT-U2 holds when I_a = empty   (Theorem X: a isolated => Q = {a} + (R+B1))
+        [2,449 census orientations, 0 interior-free]
+M-XA    K-2PT-A holds when C = I_a cap I_b = empty (Theorem X: Q = (A+a) + (B+b))
+        [528 census orientations, 0 interior-free]
+M-RED   both bricks hold for series/parallel decompositions => minimal counterexample
+        connected + series-indecomposable
+M-SIB-X exact sibling law  p(a,u) = (D - C_u)/(D+2e)   [5,753/5,753 at n<=9]
+M-SIB-ALL  all of U siblings, |U| in {2,3,4} => interior pair  [122 census cases]
+M-EQV   inside the slice, K-CREATE-LOW's instance IS K-2PT (lambda_a<=1/3 <=> p>=2/3)
+
+WHAT DID NOT CLOSE (the standing walls)
+---------------------------------------
+K-2PT-A, K-2PT-U2, K-CREATE-LOW.  Residual geography: connected, series-indecomposable,
+width>=3, N-containing, R not a block chain, n>=11 (this census) / n>=13 (prior census),
+rho-spectrum in the M-SUM window.  Coverage at n<=9: brick A 528/5,336 direct (9.9%);
+brick U2 11,707/31,026 direct (37.7%), and the U2 residual is exactly the regime where
+R already carries an interior pair (152/152 R-interior-free cases are block chains and
+are closed by deskL's L-U2-BC).
+
+VERIFICATION DOOR (the headline)
+--------------------------------
+n = 10 direct unlabeled census:  2,567,284 posets
+  |Max| = 2:                    755,323
+  orientations p(a,b) >= 2/3:   1,510,646
+  K-2PT-A violations:           0     (72,664 A-non-empty orientations)
+  K-2PT-U2 violations:          0     (343,328 U2-orientations)
+  interior-free cells:          9     (all X (+) B3, p=2/3, |U|=1, U=top, R a block chain)
+cumulative n <= 10: 823,443 |Max|=2 posets, 78,000 A-non-empty, 374,354 U2, 27 cells.
+cells per level 1,1,1,2,3,4,6,9 at n=3..10 = c(n-3) (supergolden).
+K-CREATE-LOW on all 185 block chains of size 3..12: 244 maximal deletions, 59 with
+  lambda<=1/3, 0 creating an interior pair.
+
+RIGS (run in this directory)
+----------------------------
+python deskM_probe.py      # n<=9 mechanism scan                     (~15 s)
+python deskM_scan.py 9     # 183,231 posets                          (~15 s)
+python deskM_scan.py 10    # 2,567,284 posets                       (~273 s)
+python deskM_mech.py       # family census                          (~10 s)
+python deskM_faces.py      # D1,S2,TW,C1,C2,U2,A2,B2                 (~16 s)
+python deskM_extra.py      # X1..X6                                 (~60 s)
+python deskM_sum.py        # S2b rho-spectrum DP                    (~20 s)
+python deskM_cover.py      # theorem coverage                       (~25 s)
+python deskM_sib.py        # Y1..Y5 sibling law                     (~14 s)
+python deskM_check.py      # -> ALL RECEIPT CHECKS PASS
+
+REFUTED (do not retry)
+----------------------
+p(a,u) = D/(D+2e) for u in Max(R)                    69,438 / 76,720 mismatches
+sum_{y in U} p(a,y) = sum C(rho+2,2)/(D+2e)          off by the g=m gap
+"a and a sibling u are twins"                         0 / 5,753 at p=1/2  (up-a = empty)
+"siblings are always ~-below a"                       max sibling value 4/9 > 1/3
