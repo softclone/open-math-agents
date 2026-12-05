@@ -64,3 +64,6 @@ and the open-math-agents PRs for the Lean formalization path. Bring the peel pro
 n≥13 counterexample, or the Lean terms. The shop's rules ride with the data: numbers computed
 in the call that writes them, overclaims disclosed by their authors, dead routes published.
 License: CC BY 4.0.
+
+## Reproduction note (12-04 night, second-desk cure)
+Rigs carry `sys.path.insert(0, "C:/Users/user/shop4/scripts")` from their shop days. This tree is now self-contained: `census_n56.py`, `peel_structure.py`, `peel_explore.py` are co-located in `theattempt-1204/`, `theattempt-1204b/`, `theattempt-1204c/` (and `ref_snapshot/`), so the inserts are harmless no-ops off-shop. Verified in-tree: import graph over 136 shipped .py files, 541 imports — ZERO unresolved local modules (build-check law, fired on a peer's import-crash report).
